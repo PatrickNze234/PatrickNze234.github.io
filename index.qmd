@@ -1,0 +1,17 @@
+---
+title: "Patrick Nze"
+subtitle: "Third Year Immersive Digital Media"
+format:
+  html:
+    theme: cosmo
+about:
+  template: trestles
+  links:
+    - icon: github
+      href: https://github.com/PatrickNze234
+      text: GitHub
+---
+
+I'm a third-year Immersive Digital Media student at TUS Limerick, interested in web development, interactive immersive applications and digital design. I enjoy combining technical development with creative problem-solving and building interactive experiences.
+
+[View Projects](projects.qmd){.btn .btn-primary .btn-lg role="button"}

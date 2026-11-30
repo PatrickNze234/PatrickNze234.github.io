@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "This page will showcase selected development and creative projects from my studies, with a focus on interactive and immersive experiences.\nThe Unity VR Rhythm Game (Assessment 2) will be the priority showcase project. Full project write-ups will be added in the next step."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About Me\nI’m a third-year Immersive Digital Media student at TUS Limerick. My interests include immersive media, software development and digital design, particularly where technical development and creative problem-solving come together.\n\n\nSkills\nI have experience using the following technologies and tools:\n\nHTML, CSS, JavaScript, TypeScript\nJava and SQL\nNext.js, Vue and Tailwind CSS\nUnity and C#\nFigma and digital creative tools\nGit and GitHub\n\n\n\nEducation\nThird Year — Immersive Digital Media\nTechnological University of the Shannon (TUS), Limerick.\n\n\nCV\nDownload my CV"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Patrick Nze",
+    "section": "",
+    "text": "I’m a third-year Immersive Digital Media student at TUS Limerick, interested in web development, interactive immersive applications and digital design. I enjoy combining technical development with creative problem-solving and building interactive experiences.\nView Projects"
+  }
+]

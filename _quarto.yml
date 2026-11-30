@@ -1,0 +1,32 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Patrick Nze"
+  site-url: "https://patricknze234.github.io"
+  description: "Portfolio of Patrick Nze - Immersive Digital Media student"
+
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: projects.qmd
+        text: Projects
+      - href: about.qmd
+        text: About
+
+    right:
+      - icon: github
+        href: https://github.com/PatrickNze234
+        aria-label: GitHub
+
+  page-footer:
+    center: "Patrick Nze. Built with Quarto, hosted on GitHub Pages."
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    toc: false

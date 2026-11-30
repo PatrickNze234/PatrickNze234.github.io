@@ -1,0 +1,8 @@
+---
+title: "Projects"
+description: "Selected development and creative projects"
+---
+
+This page will showcase selected development and creative projects from my studies, with a focus on interactive and immersive experiences.
+
+The Unity VR Rhythm Game (Assessment 2) will be the priority showcase project. Full project write-ups will be added in the next step.

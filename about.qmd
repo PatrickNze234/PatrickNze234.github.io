@@ -1,0 +1,27 @@
+---
+title: "About"
+---
+
+### About Me
+
+I'm a third-year Immersive Digital Media student at TUS Limerick. My interests include immersive media, software development and digital design, particularly where technical development and creative problem-solving come together.
+
+### Skills
+
+I have experience using the following technologies and tools:
+
+- HTML, CSS, JavaScript, TypeScript
+- Java and SQL
+- Next.js, Vue and Tailwind CSS
+- Unity and C#
+- Figma and digital creative tools
+- Git and GitHub
+
+### Education
+
+Third Year — Immersive Digital Media  
+Technological University of the Shannon (TUS), Limerick.
+
+### CV
+
+[Download my CV](files/cv.pdf){.btn .btn-outline-primary}
