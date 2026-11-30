@@ -1,0 +1,43 @@
+---
+title: "BakeOFF — XR Interaction Comparison"
+description: "A Unity 6 VR experiment comparing ray, direct and gaze/pinch interaction through a nine-cube placement task with timed trials and logging."
+image: screenshot.png
+image-alt: "First-person VR view of the ray interaction condition: a red ray reticle targets one of nine cubes arranged in an arc."
+categories: [Unity, Virtual Reality, Experimental Design]
+---
+
+### Project overview
+
+BakeOFF is a Unity 6 VR experiment built to compare three ways of interacting with the same task. Participants place one of nine cubes into a socket, with a target cube indicated by a target material and the remaining cubes acting as distractors. Separate scenes present the same task through ray, direct and gaze/pinch interaction.
+
+<img src="screenshot.png" alt="First-person VR view of the ray interaction condition: a red ray reticle targets one of nine cubes arranged in an arc." class="img-fluid">
+
+### Objective
+
+The objective was to keep the task constant while changing only the interaction technique, so that differences in how people select and place objects could be observed. The project focuses on interaction design and experimental control rather than on visual spectacle.
+
+### My role
+
+This was an individual project. Both repositories are owned by my GitHub account `PatrickNze234`, and the commit author is my other account, `Prezzi25742`. No separate team contribution is recorded. Participant codes in the code refer to test participants, not to developers.
+
+### How I built it
+
+The project uses Unity `6000.3.26f1` with C#, XR Hands 1.7.3, XR Interaction Toolkit 3.3.2, OpenXR 1.18.0, Input System 1.20.0, URP 17.3.0 and the Unity Test Framework. `TrialManager` owns the experiment loop: it stores each cube's home pose, randomly selects a target, applies target and distractor materials, records the time at the start of a trial, detects when the correct cube enters an `XRSocketInteractor`, calculates whether the placement was correct, and resets the cube for the next trial. A `MainMenu` sets the participant code and loads the chosen interaction scene. `Session` carries that state between scenes, and `ForceXRSpawn` places the XR origin at a designated spawn point.
+
+### Interaction techniques
+
+- **Ray interaction** — selecting distant cubes with a controller ray.
+- **Direct interaction** — reaching out and grabbing cubes directly.
+- **Gaze/pinch interaction** — targeting with gaze and confirming with a pinch gesture, supported by XR Hands.
+- A shared nine-cube placement task with socket interaction, target/distractor materials, random target selection, timed trials and error calculation.
+- CSV trial logging on the device for later analysis; no participant results are reproduced here.
+
+### Testing and outcome
+
+The application logs one row per placement with a participant code, variant, trial number, target, placed cube, response time and error flag. No participant results are published on this page, and no claim is made that this was a validated scientific study or that any quantitative outcome was established.
+
+### What I learned
+
+This project taught me how to design an interaction comparison so that the task stays fixed while the input method changes. I also learned how to manage state across multiple scenes, how to log trials without exposing participant identities, and how small implementation details such as cube ordering and socket release timing affect the reliability of an experiment.
+
+[View the source repository on GitHub](https://github.com/PatrickNze234/Assignment1){.btn .btn-primary}

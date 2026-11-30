@@ -1,0 +1,44 @@
+---
+title: "Unity VR Rhythm Game"
+description: "A Unity 6 VR rhythm experience: hit beat-timed blocks with energy sabers, scored on timing, combo and accuracy."
+image: screenshot.png
+image-alt: "First-person VR view of the rhythm game: two energy sabers approach a target block in a neon-lit arena, with score, combo and accuracy HUD over a retro sunset."
+categories: [Unity, Virtual Reality, Game Development]
+---
+
+### Project overview
+
+This is a Unity 6 VR rhythm prototype built as my Assessment 2 coursework. Two controller-tracked energy sabers are used to hit blocks that approach in time with a cyber/EDM soundtrack. The experience runs as a short playable loop with a countdown, live score, combo and accuracy feedback, and a results state.
+
+<img src="screenshot.png" alt="First-person VR view of the rhythm game: two energy sabers approach a target block in a neon-lit arena, with score, combo and accuracy HUD over a retro sunset." class="img-fluid">
+
+### The problem / objective
+
+The objective was to build a convincing VR rhythm interaction and make its timing feel reliable. The central technical challenge is musical timing: beats and block spawns need to be driven by the audio clock rather than frame updates, so hit judgement stays consistent even when rendering slows down.
+
+### My role
+
+I implemented the Unity gameplay systems for this project as part of my Assessment 2 coursework. The repository is owned by my GitHub account, and its commit history is attributed to the account `Prezzi25742` under the author name "Patrick". No separate team contribution is recorded in the repository. Because that account does not match my portfolio account, the exact authorship wording is being confirmed before this page is published.
+
+### How I built it
+
+The project uses Unity `6000.3.26f1` (Unity 6) with C#, the Universal Render Pipeline, XR Interaction Toolkit 3.3.2, OpenXR, XR Hands and the Input System. The architecture separates responsibilities: `MusicClock` owns musical timing using `AudioSettings.dspTime`; `BlockSpawner` creates beat-timed targets using configurable difficulty tiers; `SaberHit` handles target collisions, hit sounds and haptic impulses; and `RhythmGameManager` owns session state, scoring, combo, accuracy and the results UI. Difficulty tiers change block speed, spawn cadence and lead time as the song progresses. The visual direction uses URP materials with neon grid and sunset textures, an energy-saber model, a cyber/EDM music pack and sci-fi sound effects.
+
+### Key features
+
+- Beat-timed block spawning driven by the audio DSP clock rather than frame time
+- Saber hit detection with haptic feedback and hit audio
+- Score, combo multiplier, accuracy and miss tracking
+- Start countdown, pause and restart controls through XR controller buttons and keyboard, plus a results panel
+- Progressive difficulty tiers that change speed and spawn cadence
+- Cyber/EDM visual direction with neon and retro-sunset styling
+
+### Testing and outcome
+
+Testing on Meta Quest 2 is reported by the project owner. No on-device test report, headset capture or measured results are included in the repository, so no performance figures, grades or user numbers are claimed here. There is no verified live web demo for this VR project; the source repository is available on GitHub.
+
+### What I learned
+
+Separating musical time from frame time taught me how to make rhythm interactions dependable rather than merely visually plausible. I also learned how to combine visual, audio and haptic feedback into a single coherent hit response, how to manage XR controller input alongside in-world UI states, and how to integrate third-party XR toolkit assets and licensed audio/art into a playable experience.
+
+[View the source repository on GitHub](https://github.com/PatrickNze234/Assessment2){.btn .btn-primary}

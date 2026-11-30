@@ -1,8 +1,13 @@
 ---
 title: "Projects"
 description: "Selected development and creative projects"
+listing:
+  contents: projects
+  type: grid
+  categories: true
+  fields: [image, title, description, categories]
 ---
 
-This page will showcase selected development and creative projects from my studies, with a focus on interactive and immersive experiences.
+This page showcases selected development and creative projects from my studies, with a focus on interactive and immersive experiences.
 
-The Unity VR Rhythm Game (Assessment 2) will be the priority showcase project. Full project write-ups will be added in the next step.
+[View all repositories on GitHub](https://github.com/PatrickNze234?tab=repositories){.btn .btn-outline-secondary}

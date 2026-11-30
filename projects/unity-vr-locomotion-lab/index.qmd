@@ -1,0 +1,43 @@
+---
+title: "Unity VR Locomotion Lab"
+description: "A Unity 6 VR laboratory comparing teleport, smooth continuous and snap locomotion in a maze and obstacle environment."
+image: screenshot.png
+image-alt: "First-person VR view of a maze obstacle course with orange ramps and cyan teleport markers."
+categories: [Unity, Virtual Reality, Interaction Design]
+---
+
+### Project overview
+
+This Unity 6 VR laboratory project explores how different locomotion methods feel in a navigable maze and obstacle environment. The scene includes ramps, walls, step platforms and marked invalid zones, with teleport anchors, comfort aids and score feedback available through a wrist menu. It was built as a laboratory exercise rather than a released application.
+
+<img src="screenshot.png" alt="First-person VR view of a maze obstacle course with orange ramps and cyan teleport markers." class="img-fluid">
+
+### Objective
+
+The objective was to implement and compare teleport, smooth continuous and snap locomotion within one consistent environment, while treating comfort as a design requirement rather than an afterthought. The lab also examines how in-world and screen-space feedback can coexist without confusing the user.
+
+### My role
+
+This was an individual laboratory project. Both repositories are owned by my GitHub account `PatrickNze234`, and the commit author is my other account, `Prezzi25742`. No separate team contribution is recorded. Source code is currently private and is not linked here.
+
+### How I built it
+
+The project uses Unity `6000.3.26f1` with C#, XR Interaction Toolkit 3.3.2, OpenXR 1.19.0, Input System 1.20.0 and URP 17.3.0, with Cinemachine 3.1.8, ProBuilder 6.1.4 and VFX Graph 17.3.0 used in the scene and tooling. A central `LocomotionModeController` enables only the providers belonging to the active mode, so movement, turning and teleport interactors cannot conflict. `InvalidZoneTeleportFilter` blocks teleportation into marked areas using XRI's selection filtering. A tunnelling vignette is driven by smooth movement input, and a `WristMenuController` uses wrist angle thresholds with hysteresis to show the menu, help panel and score/reset controls. A single `ScoreManager` feeds both a physical scoreboard and a non-diegetic display.
+
+### Key features
+
+- Teleport locomotion with anchors and areas
+- Smooth continuous turning and smooth snap turning
+- Invalid-zone teleport filtering
+- Comfort vignette during smooth movement
+- Wrist menu with help and reset handling
+- Physical and non-diegetic score displays
+- Maze walls, ramps, step platforms and obstacle layout
+
+### Testing and outcome
+
+Editor testing is supported by keyboard shortcuts for switching modes and toggling the vignette. The project documentation states that no on-device test results are recorded, so no hardware performance figures or user-test outcomes are claimed here.
+
+### What I learned
+
+Building this lab taught me how to structure VR locomotion so that only one movement model is active at a time, how to use XRI selection filters to enforce spatial rules, and how comfort techniques such as vignetting and teleport blocking can be integrated into the interaction system rather than added as isolated effects.
